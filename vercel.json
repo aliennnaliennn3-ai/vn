@@ -1,0 +1,7 @@
+﻿# Vercel config (static site)
+{
+  "version": 2,
+  "name": "brk-cada-gota-conta",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
